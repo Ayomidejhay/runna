@@ -93,23 +93,23 @@ export default function Features() {
           </p>
         </div>
         <div className="flex-1 hidden lg:flex flex-col gap-5 items-center lg:items-end">
-          <Link
+          {/* <Link
             className="bg-[#1570EF] py-3 px-5 w-full md:w-82.5 text-[#ffffff] rounded-[24px] text-center"
             href="#"
           >
             Get Started For <span className="font-bold">FREE</span>
-          </Link>
+          </Link> */}
           {/* <Link
             className="bg-[#1570EF] py-3 px-5 w-full md:w-82.5 text-[#ffffff] rounded-[24px] text-center"
             href="#"
           >
             Coming <span className="font-bold">SOON...</span>
           </Link> */}
-          <div className="flex items-center justify-center gap-4">
+          <div className="flex flex-col items-center justify-center gap-4">
             <Link
               href="https://apps.apple.com/us/app/runnars-app/id6759202549"
               target="_blank"
-              className="w-40 h-11 flex items-center justify-center bg-[#000000] text-[#ffffff] font-medium rounded-[8px] transition-colors shadow-lg hover:shadow-xl transform hover:translate-y-1"
+              className="w-60 h-11 flex items-center justify-center bg-[#000000] text-[#ffffff] font-medium rounded-[8px] transition-colors shadow-lg hover:shadow-xl transform hover:translate-y-1"
             >
               <div className="flex gap-2 h-7">
                 <Image
@@ -127,7 +127,7 @@ export default function Features() {
             <Link
               href="https://play.google.com/store/apps/details?id=com.runnarsapp.mobile"
               target="_blank"
-              className="w-40 flex items-center justify-center h-11 bg-[#000000] text-[#ffffff] font-medium rounded-[8px] transition-colors shadow-lg hover:shadow-xl transform hover:translate-y-1"
+              className="w-60 flex items-center justify-center h-11 bg-[#000000] text-[#ffffff] font-medium rounded-[8px] transition-colors shadow-lg hover:shadow-xl transform hover:translate-y-1"
             >
               <div className="flex gap-2 h-7">
                 <Image

@@ -89,7 +89,7 @@ export default function Hero() {
             </motion.p>
 
             {/* CTA Button */}
-            <motion.div
+            {/* <motion.div
               variants={{
                 hidden: { opacity: 0, scale: 0.95 },
                 visible: { opacity: 1, scale: 1 },
@@ -100,10 +100,10 @@ export default function Hero() {
               <Link href="/signup">
                 Get Started For <span className="font-bold">FREE</span>
               </Link> 
-               {/* <Link href="#">
+                <Link href="#">
                 Coming <span className="font-bold">SOON...</span>
-              </Link> */}
-            </motion.div> 
+              </Link> 
+            </motion.div>  */}
 
             {/* App Store Info */}
             <motion.div
@@ -130,7 +130,7 @@ export default function Hero() {
 
             {/* App Store Buttons */}
             <motion.div
-              className="flex items-center justify-center space-x-4"
+              className="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-x-4 md:space-y-0"
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6, duration: 0.6 }}
@@ -139,7 +139,7 @@ export default function Hero() {
               <Link
                 href="https://apps.apple.com/us/app/runnars-app/id6759202549"
                 target="_blank"
-                className="bg-white text-[#1B1E21] w-full md:w-40 flex items-center justify-center h-11 font-medium rounded-[8px] transition-shadow shadow-lg hover:shadow-xl transform hover:translate-y-1"
+                className="bg-white text-[#1B1E21] w-full md:w-60 flex items-center justify-center h-11 font-medium rounded-[8px] transition-shadow shadow-lg hover:shadow-xl transform hover:translate-y-1"
               >
                 <div className="flex gap-1 h-7">
                   <Image
@@ -159,7 +159,7 @@ export default function Hero() {
               <Link
                 href="https://play.google.com/store/apps/details?id=com.runnarsapp.mobile"
                 target="_blank"
-                className="bg-white w-full md:w-40 flex items-center justify-center h-11 text-[#1B1E21] font-medium rounded-[8px] transition-shadow shadow-lg hover:shadow-xl transform hover:translate-y-1"
+                className="bg-white w-full md:w-60 flex items-center justify-center h-11 text-[#1B1E21] font-medium rounded-[8px] transition-shadow shadow-lg hover:shadow-xl transform hover:translate-y-1"
               >
                 <div className="flex gap-1 h-7">
                   <Image

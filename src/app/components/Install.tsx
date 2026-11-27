@@ -7,21 +7,21 @@ export default function Install() {
     <div className="mx-auto mt-10    gap-5 items-center ">
       <div className="flex flex-col items-center justify-center   mx-auto gap-6 py-10">
         {/* Section 1: Get Started Button */}
-        <div className="bg-[#1570EF] text-white flex items-center justify-center h-11 rounded-[24px] w-full  md:w-82.5">
+        {/* <div className="bg-[#1570EF] text-white flex items-center justify-center h-11 rounded-[24px] w-full  md:w-82.5">
           <Link href="#" className="px-6 text-center w-full ">
             Get Started For <span className="font-bold">FREE</span>
           </Link>
-          {/* <Link href="#" className="px-6 text-center w-full ">
+           <Link href="#" className="px-6 text-center w-full ">
             Coming <span className="font-bold">SOON...</span>
-          </Link> */}
-        </div>
+          </Link> 
+        </div> */}
 
         {/* Section 2: App Store Buttons (Side by side) */}
          <div className="flex flex-row justify-center items-center gap-4 w-full">
           <Link
             href="https://apps.apple.com/us/app/runnars-app/id6759202549"
             target="_blank"
-            className="w-full md:w-40 flex items-center justify-center h-11 bg-black text-white font-medium rounded-[8px] transition shadow-lg hover:shadow-xl transform hover:translate-y-1 "
+            className="w-full md:w-60 flex items-center justify-center h-11 bg-black text-white font-medium rounded-[8px] transition shadow-lg hover:shadow-xl transform hover:translate-y-1 "
           >
             <div className="flex gap-2 h-7">
               <Image
@@ -40,7 +40,7 @@ export default function Install() {
           <Link
             href="https://play.google.com/store/apps/details?id=com.runnarsapp.mobile"
             target="_blank"
-            className="w-full md:w-40 flex items-center justify-center h-11 bg-black text-white font-medium rounded-[8px] transition shadow-lg hover:shadow-xl transform hover:translate-y-1 "
+            className="w-full md:w-60 flex items-center justify-center h-11 bg-black text-white font-medium rounded-[8px] transition shadow-lg hover:shadow-xl transform hover:translate-y-1 "
           >
             <div className="flex gap-2 h-7">
               <Image
